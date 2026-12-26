@@ -1,3 +1,4 @@
-# The Mmm Family: public pages
+# The Mmm Family: old address
 
-Terms of Service and Privacy Policy of The Mmm Family, served by GitHub Pages. When the wording changes in an important way, raise `terms_version` in the game's `splash.json` so players are asked again.
+The website now lives at https://mmmfamily.shinigamisanctum.space (private repo `shinigamisanctumwebsites`, folder `mmmfamily/`).
+These pages only send visitors there.
